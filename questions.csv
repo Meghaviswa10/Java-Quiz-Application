@@ -1,0 +1,11 @@
+id,category,question,optionA,optionB,optionC,optionD,correctOption,difficulty
+1,Java,Keyword to inherit a class in Java,extends,implements,inherit,super,A,Easy
+2,Java,Default value of uninitialized boolean field in Java class,false,true,null,0,A,Easy
+3,OOP,Which pillar hides internal details from users,Abstraction,Encapsulation,Inheritance,Polymorphism,A,Easy
+4,OOP,Same method name different implementations is called,Overloading,Overriding,Encapsulation,Aggregation,D,Easy
+5,General,Which collection disallows duplicates,List,ArrayList,Set,Queue,C,Easy
+6,General,Which is thread safe,StringBuilder,StringBuffer,ArrayList,HashMap,B,Medium
+7,DBMS,Which is not a SQL command,SELECT,DELETE,UPDATE,CREATE-OBJECT,D,Medium
+8,Java,Which interface supports lambda expressions in Java 8,FunctionalInterface,Runnable,Comparable,Serializable,A,Medium
+9,General,Which sort has average O n log n,Merge Sort,Bubble Sort,Insertion Sort,Selection Sort,A,Easy
+10,OOP,Relationship Part of and Whole is,Composition,Inheritance,Association,Polymorphism,A,Medium
